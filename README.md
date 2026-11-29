@@ -503,6 +503,7 @@
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1483-kth-ancestor-of-a-tree-node) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
+| [1510-stone-game-iv](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1510-stone-game-iv) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1696-jump-game-vi](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1696-jump-game-vi) |
@@ -782,6 +783,7 @@
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1406-stone-game-iii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1406-stone-game-iii) |
+| [1510-stone-game-iv](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1510-stone-game-iv) |
 | [1610-maximum-number-of-visible-points](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1610-maximum-number-of-visible-points) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1802-maximum-value-at-a-given-index-in-a-bounded-array](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1802-maximum-value-at-a-given-index-in-a-bounded-array) |
@@ -2612,16 +2614,19 @@
 | [0292-nim-game](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0292-nim-game) |
 | [1140-stone-game-ii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1406-stone-game-iii) |
+| [1510-stone-game-iv](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1510-stone-game-iv) |
 ## Game Theory
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0292-nim-game) |
 | [1140-stone-game-ii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1406-stone-game-iii) |
+| [1510-stone-game-iv](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1510-stone-game-iv) |
 ## Nim Game
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0292-nim-game) |
+| [1510-stone-game-iv](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1510-stone-game-iv) |
 ## Impartial Game
 |  |
 | ------- |
@@ -2691,4 +2696,9 @@
 | ------- |
 | [1140-stone-game-ii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1406-stone-game-iii) |
+| [1510-stone-game-iv](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1510-stone-game-iv) |
+## Sprague–Grundy Theorem
+|  |
+| ------- |
+| [1510-stone-game-iv](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1510-stone-game-iv) |
 <!---LeetCode Topics End-->

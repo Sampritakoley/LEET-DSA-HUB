@@ -219,6 +219,7 @@
 | [1094-car-pooling](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1094-car-pooling) |
 | [1122-relative-sort-array](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1122-relative-sort-array) |
 | [1124-longest-well-performing-interval](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1124-longest-well-performing-interval) |
+| [1140-stone-game-ii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1140-stone-game-ii) |
 | [1146-snapshot-array](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1146-snapshot-array) |
 | [1162-as-far-from-land-as-possible](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1162-as-far-from-land-as-possible) |
 | [1202-smallest-string-with-swaps](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1202-smallest-string-with-swaps) |
@@ -483,6 +484,7 @@
 | [1012-numbers-with-repeated-digits](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1012-numbers-with-repeated-digits) |
 | [1048-longest-string-chain](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1048-longest-string-chain) |
 | [1092-shortest-common-supersequence](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1092-shortest-common-supersequence) |
+| [1140-stone-game-ii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1140-stone-game-ii) |
 | [1143-longest-common-subsequence](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1143-longest-common-subsequence) |
 | [1155-number-of-dice-rolls-with-target-sum](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1155-number-of-dice-rolls-with-target-sum) |
 | [1162-as-far-from-land-as-possible](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1162-as-far-from-land-as-possible) |
@@ -585,6 +587,7 @@
 | [1004-max-consecutive-ones-iii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1004-max-consecutive-ones-iii) |
 | [1094-car-pooling](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1094-car-pooling) |
 | [1124-longest-well-performing-interval](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1124-longest-well-performing-interval) |
+| [1140-stone-game-ii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1140-stone-game-ii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1248-count-number-of-nice-subarrays) |
 | [1281-can-make-palindrome-from-substring](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1281-can-make-palindrome-from-substring) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -770,6 +773,7 @@
 | [0887-super-egg-drop](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0887-super-egg-drop) |
 | [0973-k-closest-points-to-origin](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0973-k-closest-points-to-origin) |
 | [1012-numbers-with-repeated-digits](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1012-numbers-with-repeated-digits) |
+| [1140-stone-game-ii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1140-stone-game-ii) |
 | [1201-ugly-number-iii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1201-ugly-number-iii) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1248-count-number-of-nice-subarrays) |
@@ -2603,10 +2607,12 @@
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0292-nim-game) |
+| [1140-stone-game-ii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1140-stone-game-ii) |
 ## Game Theory
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0292-nim-game) |
+| [1140-stone-game-ii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1140-stone-game-ii) |
 ## Nim Game
 |  |
 | ------- |
@@ -2675,4 +2681,8 @@
 |  |
 | ------- |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [1140-stone-game-ii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1140-stone-game-ii) |
 <!---LeetCode Topics End-->

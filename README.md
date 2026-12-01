@@ -130,6 +130,7 @@
 | [0528-random-pick-with-weight](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0528-random-pick-with-weight) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0540-single-element-in-a-sorted-array) |
 | [0542-01-matrix](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0542-01-matrix) |
+| [0566-reshape-the-matrix](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0566-reshape-the-matrix) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0587-erect-the-fence](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0587-erect-the-fence) |
 | [0594-longest-harmonious-subsequence](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0594-longest-harmonious-subsequence) |
@@ -667,6 +668,7 @@
 | [0463-island-perimeter](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0463-island-perimeter) |
 | [0498-diagonal-traverse](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0498-diagonal-traverse) |
 | [0542-01-matrix](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0542-01-matrix) |
+| [0566-reshape-the-matrix](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0566-reshape-the-matrix) |
 | [0695-max-area-of-island](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0733-flood-fill) |
 | [0741-cherry-pickup](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0741-cherry-pickup) |
@@ -711,6 +713,7 @@
 | [0068-text-justification](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0068-text-justification) |
 | [0289-game-of-life](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0289-game-of-life) |
 | [0498-diagonal-traverse](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0498-diagonal-traverse) |
+| [0566-reshape-the-matrix](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0566-reshape-the-matrix) |
 | [0682-baseball-game](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0735-asteroid-collision) |
 | [0832-flipping-an-image](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0832-flipping-an-image) |

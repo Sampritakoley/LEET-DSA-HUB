@@ -148,6 +148,7 @@
 | [0654-maximum-binary-tree](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0654-maximum-binary-tree) |
 | [0658-find-k-closest-elements](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0658-find-k-closest-elements) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0673-number-of-longest-increasing-subsequence) |
+| [0679-24-game](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0679-24-game) |
 | [0682-baseball-game](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0682-baseball-game) |
 | [0689-maximum-sum-of-3-non-overlapping-subarrays](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0689-maximum-sum-of-3-non-overlapping-subarrays) |
 | [0692-top-k-frequent-words](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0692-top-k-frequent-words) |
@@ -831,6 +832,7 @@
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0668-kth-smallest-number-in-multiplication-table) |
 | [0670-maximum-swap](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0670-maximum-swap) |
 | [0672-bulb-switcher-ii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0672-bulb-switcher-ii) |
+| [0679-24-game](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0679-24-game) |
 | [0754-reach-a-number](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0754-reach-a-number) |
 | [0779-k-th-symbol-in-grammar](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0779-k-th-symbol-in-grammar) |
 | [0829-consecutive-numbers-sum](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0829-consecutive-numbers-sum) |
@@ -1001,6 +1003,7 @@
 | [0306-additive-number](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0306-additive-number) |
 | [0357-count-numbers-with-unique-digits](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0357-count-numbers-with-unique-digits) |
 | [0494-target-sum](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0494-target-sum) |
+| [0679-24-game](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0679-24-game) |
 | [0773-sliding-puzzle](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0773-sliding-puzzle) |
 | [0797-all-paths-from-source-to-target](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0797-all-paths-from-source-to-target) |
 | [1096-brace-expansion-ii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1096-brace-expansion-ii) |

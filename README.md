@@ -567,6 +567,7 @@
 | [3699-number-of-zigzag-arrays-i](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/3699-number-of-zigzag-arrays-i) |
 | [3700-number-of-zigzag-arrays-ii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/3700-number-of-zigzag-arrays-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3753-total-waviness-of-numbers-in-range-ii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/3753-total-waviness-of-numbers-in-range-ii) |
 ## Greedy
 |  |
 | ------- |
@@ -890,6 +891,7 @@
 | [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/3559-number-of-ways-to-assign-edge-weights-ii) |
 | [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/3629-minimum-jumps-to-reach-end-via-prime-teleportation) |
 | [3700-number-of-zigzag-arrays-ii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/3700-number-of-zigzag-arrays-ii) |
+| [3753-total-waviness-of-numbers-in-range-ii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/3753-total-waviness-of-numbers-in-range-ii) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3894-traffic-signal-color](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/3894-traffic-signal-color) |
 | [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |

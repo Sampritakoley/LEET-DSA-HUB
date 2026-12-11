@@ -358,6 +358,7 @@
 | [3838-weighted-word-mapping](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/3838-weighted-word-mapping) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
+| [3976-maximum-subarray-sum-after-multiplier](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/3976-maximum-subarray-sum-after-multiplier) |
 ## Two Pointers
 |  |
 | ------- |
@@ -568,6 +569,7 @@
 | [3700-number-of-zigzag-arrays-ii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/3700-number-of-zigzag-arrays-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3753-total-waviness-of-numbers-in-range-ii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/3753-total-waviness-of-numbers-in-range-ii) |
+| [3976-maximum-subarray-sum-after-multiplier](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/3976-maximum-subarray-sum-after-multiplier) |
 ## Greedy
 |  |
 | ------- |

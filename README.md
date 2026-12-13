@@ -1674,6 +1674,7 @@
 | [0327-count-of-range-sum](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0327-count-of-range-sum) |
 | [0493-reverse-pairs](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0493-reverse-pairs) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0673-number-of-longest-increasing-subsequence) |
+| [0715-range-module](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0715-range-module) |
 | [0729-my-calendar-i](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0729-my-calendar-i) |
 | [3161-block-placement-queries](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/3161-block-placement-queries) |
 | [3479-fruits-into-baskets-iii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/3479-fruits-into-baskets-iii) |
@@ -1697,6 +1698,7 @@
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 | [0456-132-pattern](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0456-132-pattern) |
 | [0493-reverse-pairs](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0493-reverse-pairs) |
+| [0715-range-module](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0715-range-module) |
 | [0729-my-calendar-i](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0729-my-calendar-i) |
 | [0975-odd-even-jump](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0975-odd-even-jump) |
 | [2034-stock-price-fluctuation](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2034-stock-price-fluctuation) |
@@ -2328,6 +2330,7 @@
 | [0705-design-hashset](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0706-design-hashmap) |
 | [0707-design-linked-list](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0707-design-linked-list) |
+| [0715-range-module](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0715-range-module) |
 | [0729-my-calendar-i](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0729-my-calendar-i) |
 | [0901-online-stock-span](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0933-number-of-recent-calls) |

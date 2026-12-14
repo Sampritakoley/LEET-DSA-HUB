@@ -118,6 +118,7 @@
 | [0436-find-right-interval](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0436-find-right-interval) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0456-132-pattern](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0456-132-pattern) |
+| [0457-circular-array-loop](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0457-circular-array-loop) |
 | [0463-island-perimeter](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0463-island-perimeter) |
 | [0472-concatenated-words](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0472-concatenated-words) |
 | [0474-ones-and-zeroes](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0474-ones-and-zeroes) |
@@ -391,6 +392,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0392-is-subsequence](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0443-string-compression) |
+| [0457-circular-array-loop](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0457-circular-array-loop) |
 | [0567-permutation-in-string](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0567-permutation-in-string) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0611-valid-triangle-number](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0611-valid-triangle-number) |
@@ -1289,6 +1291,7 @@
 | [0424-longest-repeating-character-replacement](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0451-sort-characters-by-frequency) |
+| [0457-circular-array-loop](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0457-circular-array-loop) |
 | [0496-next-greater-element-i](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0496-next-greater-element-i) |
 | [0523-continuous-subarray-sum](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0525-contiguous-array) |
@@ -2857,4 +2860,8 @@
 |  |
 | ------- |
 | [1114-print-in-order](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1114-print-in-order) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0457-circular-array-loop](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0457-circular-array-loop) |
 <!---LeetCode Topics End-->

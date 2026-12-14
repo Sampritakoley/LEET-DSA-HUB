@@ -84,6 +84,7 @@
 | [0240-search-a-2d-matrix-ii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0240-search-a-2d-matrix-ii) |
 | [0274-h-index](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0274-h-index) |
 | [0275-h-index-ii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0275-h-index-ii) |
+| [0287-find-the-duplicate-number](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0287-find-the-duplicate-number) |
 | [0289-game-of-life](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0289-game-of-life) |
 | [0300-longest-increasing-subsequence](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0300-longest-increasing-subsequence) |
 | [0303-range-sum-query-immutable](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0303-range-sum-query-immutable) |
@@ -386,6 +387,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0234-palindrome-linked-list) |
+| [0287-find-the-duplicate-number](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0345-reverse-vowels-of-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0349-intersection-of-two-arrays) |
@@ -922,6 +924,7 @@
 | [0240-search-a-2d-matrix-ii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0240-search-a-2d-matrix-ii) |
 | [0275-h-index-ii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0275-h-index-ii) |
 | [0278-first-bad-version](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0278-first-bad-version) |
+| [0287-find-the-duplicate-number](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0300-longest-increasing-subsequence) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0327-count-of-range-sum](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0327-count-of-range-sum) |
@@ -1054,6 +1057,7 @@
 | [0089-gray-code](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0089-gray-code) |
 | [0090-subsets-ii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0090-subsets-ii) |
 | [0222-count-complete-tree-nodes](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0222-count-complete-tree-nodes) |
+| [0287-find-the-duplicate-number](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0338-counting-bits) |
 | [0638-shopping-offers](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0638-shopping-offers) |
 | [0672-bulb-switcher-ii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0672-bulb-switcher-ii) |
@@ -2593,6 +2597,7 @@
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0164-maximum-gap) |
+| [0287-find-the-duplicate-number](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0287-find-the-duplicate-number) |
 | [0523-continuous-subarray-sum](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0523-continuous-subarray-sum) |
 ## Sweep Line
 |  |
@@ -2864,5 +2869,6 @@
 |  |
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0142-linked-list-cycle-ii) |
+| [0287-find-the-duplicate-number](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0287-find-the-duplicate-number) |
 | [0457-circular-array-loop](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0457-circular-array-loop) |
 <!---LeetCode Topics End-->

@@ -1,11 +1,9 @@
 class Solution {
-
-    // 4 possible directions
     private final int[][] DIRS = {
-        {1, 0},   // Down
-        {-1, 0},  // Up
-        {0, 1},   // Right
-        {0, -1}   // Left
+        {1, 0},  
+        {-1, 0}, 
+        {0, 1},   
+        {0, -1}  
     };
 
     private int[][] dp;
@@ -19,8 +17,6 @@ class Solution {
         dp = new int[m][n];
 
         int ans = 0;
-
-        // Start DFS from every cell
         for (int i = 0; i < m; i++) {
             for (int j = 0; j < n; j++) {
                 ans = Math.max(ans, dfs(matrix, i, j));

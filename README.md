@@ -301,6 +301,7 @@
 | [1920-build-array-from-permutation](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1929-concatenation-of-array) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1944-number-of-visible-people-in-a-queue) |
+| [1947-maximum-compatibility-score-sum](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1947-maximum-compatibility-score-sum) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1970-last-day-where-you-can-still-cross) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
@@ -560,6 +561,7 @@
 | [1723-find-minimum-time-to-finish-all-jobs](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1723-find-minimum-time-to-finish-all-jobs) |
 | [1857-largest-color-value-in-a-directed-graph](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1857-largest-color-value-in-a-directed-graph) |
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1888-minimum-number-of-flips-to-make-the-binary-string-alternating) |
+| [1947-maximum-compatibility-score-sum](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1947-maximum-compatibility-score-sum) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [2050-parallel-courses-iii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2050-parallel-courses-iii) |
 | [2090-number-of-ways-to-arrive-at-destination](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2090-number-of-ways-to-arrive-at-destination) |
@@ -1050,6 +1052,7 @@
 | [1240-tiling-a-rectangle-with-the-fewest-squares](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1240-tiling-a-rectangle-with-the-fewest-squares) |
 | [1516-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1516-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n) |
 | [1723-find-minimum-time-to-finish-all-jobs](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1723-find-minimum-time-to-finish-all-jobs) |
+| [1947-maximum-compatibility-score-sum](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1947-maximum-compatibility-score-sum) |
 | [2375-construct-smallest-number-from-di-string](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2375-construct-smallest-number-from-di-string) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Bit Manipulation
@@ -1074,6 +1077,7 @@
 | [1680-concatenation-of-consecutive-binary-numbers](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1680-concatenation-of-consecutive-binary-numbers) |
 | [1723-find-minimum-time-to-finish-all-jobs](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1723-find-minimum-time-to-finish-all-jobs) |
 | [1763-longest-nice-substring](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1763-longest-nice-substring) |
+| [1947-maximum-compatibility-score-sum](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1947-maximum-compatibility-score-sum) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/3534-path-existence-queries-in-a-graph-ii) |
@@ -2721,6 +2725,7 @@
 | [0638-shopping-offers](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0638-shopping-offers) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/0847-shortest-path-visiting-all-nodes) |
 | [1723-find-minimum-time-to-finish-all-jobs](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1723-find-minimum-time-to-finish-all-jobs) |
+| [1947-maximum-compatibility-score-sum](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1947-maximum-compatibility-score-sum) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 ## Dijkstra's Algorithm
 |  |
@@ -2902,4 +2907,32 @@
 |  |
 | ------- |
 | [2360-longest-cycle-in-a-graph](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2360-longest-cycle-in-a-graph) |
+## Hungarian Algorithm
+|  |
+| ------- |
+| [1947-maximum-compatibility-score-sum](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1947-maximum-compatibility-score-sum) |
+## Bipartite Graph
+|  |
+| ------- |
+| [1947-maximum-compatibility-score-sum](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1947-maximum-compatibility-score-sum) |
+## Successive Shortest Path Algorithm
+|  |
+| ------- |
+| [1947-maximum-compatibility-score-sum](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1947-maximum-compatibility-score-sum) |
+## Matching (Graph)
+|  |
+| ------- |
+| [1947-maximum-compatibility-score-sum](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1947-maximum-compatibility-score-sum) |
+## Perfect Matching
+|  |
+| ------- |
+| [1947-maximum-compatibility-score-sum](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1947-maximum-compatibility-score-sum) |
+## Minimum-Cost Flow
+|  |
+| ------- |
+| [1947-maximum-compatibility-score-sum](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1947-maximum-compatibility-score-sum) |
+## Flow Network
+|  |
+| ------- |
+| [1947-maximum-compatibility-score-sum](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1947-maximum-compatibility-score-sum) |
 <!---LeetCode Topics End-->

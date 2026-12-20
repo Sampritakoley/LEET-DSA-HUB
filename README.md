@@ -312,6 +312,7 @@
 | [2089-find-target-indices-after-sorting-array](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/main/2104-sum-of-subarray-ranges/) | Medium |
+| [2106-maximum-fruits-harvested-after-at-most-k-steps](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2106-maximum-fruits-harvested-after-at-most-k-steps) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2140-solving-questions-with-brainpower](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2140-solving-questions-with-brainpower) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -668,6 +669,7 @@
 | [1732-find-the-highest-altitude](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1732-find-the-highest-altitude) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1878-get-biggest-three-rhombus-sums-in-a-grid](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1878-get-biggest-three-rhombus-sums-in-a-grid) |
+| [2106-maximum-fruits-harvested-after-at-most-k-steps](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2106-maximum-fruits-harvested-after-at-most-k-steps) |
 | [2439-minimize-maximum-of-array](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2439-minimize-maximum-of-array) |
 | [2615-sum-of-distances](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2615-sum-of-distances) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/3312-sorted-gcd-pair-queries) |
@@ -997,6 +999,7 @@
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2106-maximum-fruits-harvested-after-at-most-k-steps](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2106-maximum-fruits-harvested-after-at-most-k-steps) |
 | [2187-minimum-time-to-complete-trips](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2187-minimum-time-to-complete-trips) |
 | [2332-the-latest-time-to-catch-a-bus](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2332-the-latest-time-to-catch-a-bus) |
 | [2439-minimize-maximum-of-array](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2439-minimize-maximum-of-array) |
@@ -1585,6 +1588,7 @@
 | [1763-longest-nice-substring](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1763-longest-nice-substring) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1888-minimum-number-of-flips-to-make-the-binary-string-alternating) |
+| [2106-maximum-fruits-harvested-after-at-most-k-steps](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2106-maximum-fruits-harvested-after-at-most-k-steps) |
 | [2762-continuous-subarrays](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2762-continuous-subarrays) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/3090-maximum-length-substring-with-two-occurrences) |

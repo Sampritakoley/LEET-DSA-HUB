@@ -1386,6 +1386,7 @@
 | [2781-length-of-the-longest-valid-substring](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2781-length-of-the-longest-valid-substring) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+| [3298-count-substrings-that-can-be-rearranged-to-contain-a-string-ii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/3298-count-substrings-that-can-be-rearranged-to-contain-a-string-ii) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/3312-sorted-gcd-pair-queries) |
 | [3488-closest-equal-element-queries](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/3488-closest-equal-element-queries) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/3532-path-existence-queries-in-a-graph-i) |
@@ -1544,6 +1545,7 @@
 | [2781-length-of-the-longest-valid-substring](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2781-length-of-the-longest-valid-substring) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
+| [3298-count-substrings-that-can-be-rearranged-to-contain-a-string-ii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/3298-count-substrings-that-can-be-rearranged-to-contain-a-string-ii) |
 | [3498-reverse-degree-of-a-string](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/3498-reverse-degree-of-a-string) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/3501-maximize-active-section-with-trade-ii) |
@@ -1596,6 +1598,7 @@
 | [2781-length-of-the-longest-valid-substring](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2781-length-of-the-longest-valid-substring) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+| [3298-count-substrings-that-can-be-rearranged-to-contain-a-string-ii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/3298-count-substrings-that-can-be-rearranged-to-contain-a-string-ii) |
 ## Queue
 |  |
 | ------- |

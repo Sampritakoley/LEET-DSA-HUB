@@ -315,6 +315,7 @@
 | [2104-sum-of-subarray-ranges](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2106-maximum-fruits-harvested-after-at-most-k-steps](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2106-maximum-fruits-harvested-after-at-most-k-steps) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
+| [2134-minimum-swaps-to-group-all-1s-together-ii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2134-minimum-swaps-to-group-all-1s-together-ii) |
 | [2140-solving-questions-with-brainpower](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2140-solving-questions-with-brainpower) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2161-partition-array-according-to-given-pivot) |
@@ -1598,6 +1599,7 @@
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/1888-minimum-number-of-flips-to-make-the-binary-string-alternating) |
 | [2106-maximum-fruits-harvested-after-at-most-k-steps](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2106-maximum-fruits-harvested-after-at-most-k-steps) |
+| [2134-minimum-swaps-to-group-all-1s-together-ii](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2134-minimum-swaps-to-group-all-1s-together-ii) |
 | [2762-continuous-subarrays](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2762-continuous-subarrays) |
 | [2781-length-of-the-longest-valid-substring](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2781-length-of-the-longest-valid-substring) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Sampritakoley/LEET-DSA-HUB/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
